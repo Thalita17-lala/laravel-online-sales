@@ -1,5 +1,3 @@
 {
-  "buildCommand": null,
-  "outputDirectory": null,
-  "framework": null
+  "framework": "container"
 }
